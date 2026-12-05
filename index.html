@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pinch Park™: Hang Out & Play on Apple Vision Pro</title>
-<meta name="description" content="Pinch Park™ is a social game for Apple Vision Pro, $4.99 on the App Store, also coming to Meta Quest and Steam. Meet people at the Park, high-five for real with hand tracking, play 32 games including pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
+<title>Pinch Park™: Hang Out & Play Together on Apple Vision Pro, Meta Quest and Steam</title>
+<meta name="description" content="Pinch Park™ is a social game coming to Apple Vision Pro, Meta Quest and Steam, where players on all three meet in the same Park. High-five for real with hand tracking, play 32 games including pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="Pinch Park™: Hang out & play on Apple Vision Pro">
-<meta property="og:description" content="Meet people at the Park, high-five for real, and play 32 games together. $4.99 on Apple Vision Pro.">
+<meta property="og:title" content="Pinch Park™: Hang out &amp; play together">
+<meta property="og:description" content="Meet people at the Park, high-five for real, and play 32 games together. Coming soon to Apple Vision Pro, Meta Quest and Steam.">
 <meta property="og:image" content="https://pinchpark.com/og.png">
 <meta property="og:url" content="https://pinchpark.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -50,8 +50,11 @@
   .sky-copy h1 { font-size: clamp(46px, 7.4vw, 92px); line-height: .98; font-weight: 900; text-wrap: balance; }
   .sky-copy p { font-size: clamp(19px, 2.2vw, 22px); max-width: 36ch; margin: 22px 0 28px; opacity: .95; }
   .cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
-  .store { display: inline-flex; flex-direction: column; background: #fff; color: var(--plum); border-radius: 16px; padding: 10px 22px; text-decoration: none; font: 800 18px var(--display); box-shadow: 0 10px 30px rgba(20, 0, 50, .3); }
-  .store small { font: 600 12px var(--text); color: var(--muted); }
+  .platforms { display: inline-flex; flex-direction: column; background: #fff; color: var(--plum); border-radius: 16px; padding: 10px 22px 12px; box-shadow: 0 10px 30px rgba(20, 0, 50, .3); }
+  .platforms small { font: 600 12px var(--text); color: var(--muted); }
+  .platforms ul { display: flex; flex-wrap: wrap; align-items: center; list-style: none; margin: 4px 0 0; padding: 0; font: 800 18px var(--display); }
+  .platforms li { white-space: nowrap; }
+  .platforms li + li::before { content: ""; display: inline-block; width: 1px; height: 18px; margin: 0 14px; vertical-align: -3px; background: rgba(60, 20, 90, .25); }
   .ghost { color: #fff; font-weight: 700; padding: 12px 6px; }
   /* The lawn: an interactive slice of the Park. Walk, sit on a bench, or sit down at the chess table to play. */
   .lawn { position: relative; z-index: 2; height: max(300px, 26vw); margin-top: 18px; outline: none; }
@@ -281,11 +284,12 @@
     </nav>
     <div class="sky-copy">
       <h1>Pinch where you want to go.</h1>
-      <p>Pinch Park is a social world for Apple Vision Pro, also coming to Meta Quest and Steam so friends on every headset can play together. Hang out at the Park, high-five for real, and play 32 games with friends.</p>
+      <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 32 games with friends.</p>
       <div class="cta-row">
-        <span class="store" aria-label="Coming soon to Apple Vision Pro for $4.99"><small>Coming soon · $4.99 on</small>Apple Vision Pro</span>
-        <span class="store" aria-label="Coming soon to Meta Quest"><small>Coming soon to</small>Meta Quest</span>
-        <span class="store" aria-label="Coming soon to Steam"><small>Coming soon to</small>Steam</span>
+        <div class="platforms" role="group" aria-label="Coming soon to Apple Vision Pro, Meta Quest and Steam">
+          <small>Coming soon · play together on</small>
+          <ul><li>Apple Vision Pro</li><li>Meta Quest</li><li>Steam</li></ul>
+        </div>
         <a class="ghost" href="#games">See the games</a>
       </div>
     </div>
@@ -1040,7 +1044,7 @@
           <li><span class="ico" aria-hidden="true">🗣️</span><div><h3>Talk like you're there</h3><p>Voice chat gets louder as you walk closer to someone, just like real life.</p></div></li>
           <li><span class="ico" aria-hidden="true">✋</span><div><h3>High-five for real</h3><p>Your character copies your real head and hands. Raise your hand and meet a friend's.</p></div></li>
           <li><span class="ico" aria-hidden="true">🏠</span><div><h3>Friends and houses</h3><p>Add friends you meet, invite them over to your place, trade items and send gifts.</p></div></li>
-          <li><span class="ico" aria-hidden="true">📞</span><div><h3>FaceTime game night</h3><p>Play together over FaceTime with SharePlay and Spatial Personas.</p></div></li>
+          <li><span class="ico" aria-hidden="true">🌐</span><div><h3>Every device, one Park</h3><p>Friends on Apple Vision Pro, Meta Quest and Steam meet in the same Park and play the same games.</p></div></li>
         </ul>
       </div>
       <div>
@@ -1139,12 +1143,12 @@
   <section id="faq">
     <div class="wrap faq">
       <div class="lead"><h2>Questions</h2></div>
-      <details><summary>How much does it cost?</summary><p>Pinch Park is $4.99 (US) on the App Store, a one-time purchase. Prices in other countries are set by Apple in local currency. Inside the game you earn coins by playing, working shifts and winning games. Coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 32 games.</p></details>
-      <details><summary>What do I need to play?</summary><p>An Apple Vision Pro. You play with your hands: look and pinch. A game controller works too, if you have one.</p></details>
-      <details><summary>Is it coming to Meta Quest or Steam?</summary><p>Yes. We're working on versions for Meta Quest and for SteamVR headsets on PC, built so players on Apple Vision Pro, Meta Quest and Steam can all play together. They aren't available yet; we'll announce them here when they are. Those versions are for ages 13 and up.</p></details>
+      <details><summary>How much does it cost?</summary><p>On Apple Vision Pro, Pinch Park will be $4.99 (US) on the App Store, a one-time purchase, with prices in other countries set by Apple in local currency. We'll announce the prices for Meta Quest and Steam before they launch. Inside the game you earn coins by playing, working shifts and winning games. Coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 32 games.</p></details>
+      <details><summary>What do I need to play?</summary><p>An Apple Vision Pro, a Meta Quest, or a Windows PC with a SteamVR headset. You play with your hands (on Apple Vision Pro, look and pinch), and controllers work too.</p></details>
+      <details><summary>Can I play with friends on other devices?</summary><p>Yes. Players on Apple Vision Pro, Meta Quest and Steam all meet in the same Park, add each other as friends, visit each other's houses and play the same games. You sign in with the account your device already uses, with no password. On Meta Quest and Steam, Pinch Park is for ages 13 and up.</p></details>
       <details><summary>Do I have to walk around my room?</summary><p>No. Play seated or standing in one place: the game moves you. Just keep the space around you clear.</p></details>
-      <details><summary>Can I play with my friends?</summary><p>Yes. Meet up at the Park, invite friends to your house, or start a FaceTime game night with SharePlay. All 32 games can be played with friends, and you can practice against the computer any time.</p></details>
-      <details><summary>Is it OK for kids?</summary><p>Players under 13 automatically get kid-safe mode, and a parent or guardian agrees to the rules for anyone under 18. Apple recommends Apple Vision Pro for ages 13 and up, so younger children should play only with a parent's permission and supervision.</p></details>
+      <details><summary>Can I play with my friends?</summary><p>Yes. Meet up at the Park, add friends, and invite them to your house. All 32 games can be played with friends, and you can practice against the computer any time.</p></details>
+      <details><summary>Is it OK for kids?</summary><p>A parent or guardian agrees to the rules for anyone under 18. On Meta Quest and Steam, Pinch Park is for ages 13 and up. On Apple Vision Pro, players under 13 automatically get kid-safe mode (no voice chat, quick phrases only, no trading), and since Apple recommends Apple Vision Pro for ages 13 and up, younger children should play only with a parent's permission and supervision.</p></details>
       <details><summary>I need help with something.</summary><p>Visit <a href="/support.html">Support</a> or email <a href="mailto:support@pinchpark.com">support@pinchpark.com</a>.</p></details>
     </div>
   </section>
@@ -1161,7 +1165,7 @@
         <a href="mailto:support@pinchpark.com">support@pinchpark.com</a>
       </nav>
     </div>
-    <p class="legal">© 2026 Pinch Park LLC. All rights reserved. Pinch Park™, the Pinch Park logo and characters are trademarks of Pinch Park LLC. Pinch Park is an independent game and is not made, sponsored or endorsed by Apple Inc., Meta Platforms, Inc. or Valve Corporation. Apple, Apple Vision Pro, SharePlay and FaceTime are trademarks of Apple Inc. Meta and Meta Quest are trademarks of Meta Platforms, Inc. ©2026 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries. Pictures on this page are illustrations unless marked as screenshots.</p>
+    <p class="legal">© 2026 Pinch Park LLC. All rights reserved. Pinch Park™, the Pinch Park logo and characters are trademarks of Pinch Park LLC. Pinch Park is an independent game and is not made, sponsored or endorsed by Apple Inc., Meta Platforms, Inc. or Valve Corporation. Apple and Apple Vision Pro are trademarks of Apple Inc. Meta and Meta Quest are trademarks of Meta Platforms, Inc. ©2026 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries. SteamVR is a trademark of Valve Corporation. Pictures on this page are illustrations unless marked as screenshots.</p>
   </div>
 </footer>
 
