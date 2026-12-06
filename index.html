@@ -55,6 +55,8 @@
   .platforms ul { display: flex; flex-wrap: wrap; align-items: center; list-style: none; margin: 4px 0 0; padding: 0; font: 800 18px var(--display); }
   .platforms li { white-space: nowrap; display: inline-flex; align-items: center; }
   .platforms li.logo img { display: block; height: 22px; width: auto; }
+  .platforms .price { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(60, 20, 90, .12); font: 600 13px var(--text); color: var(--muted); }
+  .platforms .price strong { font: 800 18px var(--display); color: var(--plum); margin-right: 4px; }
   .platforms li + li::before { content: ""; display: inline-block; width: 1px; height: 18px; margin: 0 14px; vertical-align: -3px; background: rgba(60, 20, 90, .25); }
   .ghost { color: #fff; font-weight: 700; padding: 12px 6px; }
   /* The lawn: an interactive slice of the Park. Walk, sit on a bench, or sit down at the chess table to play. */
@@ -287,9 +289,10 @@
       <h1>Pinch where you want to go.</h1>
       <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 32 games with friends.</p>
       <div class="cta-row">
-        <div class="platforms" role="group" aria-label="Coming soon to Apple Vision Pro, Meta Quest and Steam">
+        <div class="platforms" role="group" aria-label="Coming soon to Apple Vision Pro, Meta Quest and Steam, $9.99">
           <small>Coming soon · play together on</small>
           <ul><li>Apple Vision Pro</li><li>Meta Quest</li><li class="logo"><img src="/steam-logo.svg" alt="Steam" width="74" height="22"></li></ul>
+          <span class="price"><strong>$9.99</strong> one-time purchase · no subscriptions</span>
         </div>
         <a class="ghost" href="#games">See the games</a>
       </div>
