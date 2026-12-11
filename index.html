@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pinch Park™: Hang Out & Play Together on Apple Vision Pro, Meta Quest and Steam</title>
-<meta name="description" content="Pinch Park™ is a social game coming to Apple Vision Pro, Meta Quest and Steam, where players on all three meet in the same Park. High-five for real with hand tracking, play 34 games including laser tag, pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
+<meta name="description" content="Pinch Park™ is a social game coming to Apple Vision Pro, Meta Quest and Steam, where players on all three meet in the same Park. High-five for real with hand tracking, play 36 games including laser tag, pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="Pinch Park™: Hang out &amp; play together">
-<meta property="og:description" content="Meet people at the Park, high-five for real, and play 34 games together. Coming soon to Apple Vision Pro, Meta Quest and Steam.">
+<meta property="og:description" content="Meet people at the Park, high-five for real, and play 36 games together. Coming soon to Apple Vision Pro, Meta Quest and Steam.">
 <meta property="og:image" content="https://pinchpark.com/og.png">
 <meta property="og:url" content="https://pinchpark.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -141,6 +141,8 @@
   .hand-tile p { margin: 6px 0 0; opacity: .92; font-size: 17px; }
   .t-archery { background: #2E6B3E; }
   .t-lasertag { background: #2B1B6B; }
+  .t-rush { background: #2F8FD8; }
+  .t-comet { background: #141A44; }
   .t-chess { background: #4B2E83; }
   .t-splash { background: #1F5A73; }
   .t-pool { background: #1E6B45; }
@@ -294,7 +296,7 @@
     </nav>
     <div class="sky-copy">
       <h1>Pinch where you want to go.</h1>
-      <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 34 games with friends, from chess to 3-on-3 Laser Tag.</p>
+      <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 36 games, from chess with friends to 3-on-3 Laser Tag and high-score runs in Pinch Rush and Comet Crusher.</p>
       <div class="cta-row">
         <div class="platforms" role="group" aria-label="Coming soon to Apple Vision Pro, Meta Quest and Steam, $9.99">
           <small>Coming soon · play together on</small>
@@ -499,7 +501,7 @@
     <div class="board" id="chess-board" role="group" aria-label="Chessboard. White is at the bottom."></div>
     <div class="files" aria-hidden="true"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
     <div class="chess-bottom">
-      <p>In Pinch Park you play at real tables with friends, or the computer. Chess is 1 of 34 games. <a href="#games" id="chess-more">See them all</a></p>
+      <p>In Pinch Park you play at real tables with friends, or the computer. Chess is 1 of 36 games. <a href="#games" id="chess-more">See them all</a></p>
       <button class="btn" id="chess-new" type="button">New game</button>
     </div>
   </div>
@@ -509,8 +511,8 @@
   <section id="games">
     <div class="wrap">
       <div class="lead">
-        <h2>34 games, played together.</h2>
-        <p>Pull up a seat at a game table with a friend, or practice against the computer. Team up for 3-on-3 Laser Tag, race down mountains and round a track, fish off the dock at the lake, or walk past any table at the Park to watch a game live.</p>
+        <h2>36 games, played together.</h2>
+        <p>Pull up a seat at a game table with a friend, or practice against the computer. Team up for 3-on-3 Laser Tag, race down mountains and round a track, fish off the dock at the lake, or walk past any table at the Park to watch a game live. And when you want to play on your own, chase the top 10 in Pinch Rush and Comet Crusher.</p>
       </div>
 
       <!-- Real screenshots: drop images into /shots with these names and they replace the drawings automatically. -->
@@ -575,6 +577,47 @@
             <img src="/shots/lasertag.jpg" alt="Laser Tag in Pinch Park" onerror="this.remove()">
           </div>
           <div class="words"><h3>Laser Tag <span class="new">New</span></h3><p>A laser cannon in each hand. Five modes (Team Tag, Capture the Flag, Free-for-All, King of the Hill and Juggernaut) on four arenas: neon, a city rooftop, a space station and the new Toy Room, where you're shrunk down in a giant bedroom. Level up to unlock laser cannon skins, zap beams and tag effects. Bring friends in a party, or play the computer any time.</p></div>
+        </article>
+
+        <article class="hand-tile t-rush">
+          <div class="pic">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs><linearGradient id="rushsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FB8FF"/><stop offset="1" stop-color="#E4F1FF"/></linearGradient></defs>
+              <rect width="400" height="240" fill="url(#rushsky)"/>
+              <g fill="#fff"><circle cx="60" cy="54" r="18"/><circle cx="82" cy="48" r="22"/><circle cx="104" cy="56" r="16"/><circle cx="320" cy="40" r="14"/><circle cx="338" cy="34" r="18"/><circle cx="356" cy="42" r="13"/></g>
+              <path d="M120 240 L178 110 L222 110 L280 240 Z" fill="#8EE3C8"/>
+              <path d="M138 200 L262 200 L270 218 L130 218 Z M156 160 L244 160 L250 172 L150 172 Z M170 128 L230 128 L234 136 L166 136 Z" fill="#B9F2E0"/>
+              <path d="M120 240 L178 110 M280 240 L222 110" stroke="#00E5B0" stroke-width="5"/>
+              <rect x="176" y="80" width="48" height="26" rx="4" fill="#FF4F8B"/><path d="M190 93 h14 v-5 l9 8 l-9 8 v-5 h-14 z" fill="#fff"/>
+              <g><rect x="150" y="140" width="100" height="12" rx="4" fill="#FFB020"/><rect x="150" y="152" width="5" height="34" fill="#EDEDF5"/><rect x="245" y="152" width="5" height="34" fill="#EDEDF5"/></g>
+              <g><rect x="134" y="196" width="132" height="10" rx="3" fill="#FF4F8B"/><rect x="134" y="196" width="16" height="10" fill="#fff"/><rect x="166" y="196" width="16" height="10" fill="#fff"/><rect x="198" y="196" width="16" height="10" fill="#fff"/><rect x="230" y="196" width="16" height="10" fill="#fff"/></g>
+              <path d="M200 166 l7 9 l-7 9 l-7 -9 z" fill="#3AF0FF"/><path d="M200 112 l3 -9 l3 9 l9 0 l-7 6 l3 9 l-8 -5 l-8 5 l3 -9 l-7 -6 z" fill="#FFD23A"/>
+              <g transform="translate(330 120)"><circle r="14" fill="#FF4F8B"/><circle cx="18" cy="8" r="12" fill="#FFB020"/><path d="M0 14 L4 50 M18 20 L8 50" stroke="#fff" stroke-width="1.5"/></g>
+              <g transform="translate(58 150)"><rect x="-34" y="0" width="68" height="10" rx="4" fill="#6FD36F"/><path d="M-30 10 L0 46 L30 10 Z" fill="#A8825C"/><path d="M-12 0 l6 -20 l6 20 z" fill="#3FAE5A"/><path d="M6 0 l5 -16 l5 16 z" fill="#FF8FB8"/></g>
+            </svg>
+            <img src="/shots/rush.jpg" alt="Pinch Rush in Pinch Park" onerror="this.remove()">
+          </div>
+          <div class="words"><h3>Pinch Rush <span class="new">New</span></h3><p>Run along a path in the sky that keeps getting faster. Pinch and pull down to slide, pinch, lift and let go to jump logs, cones, hedges and gaps, and pinch left or right to turn at corners. Grab gems and bonus stars, and chase a spot on the top 10, shared by players on every device.</p></div>
+        </article>
+
+        <article class="hand-tile t-comet">
+          <div class="pic">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs><linearGradient id="cometsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05061A"/><stop offset="1" stop-color="#1B1A4A"/></linearGradient></defs>
+              <rect width="400" height="240" fill="url(#cometsky)"/>
+              <g fill="#fff" opacity=".85"><circle cx="30" cy="30" r="1.4"/><circle cx="90" cy="70" r="1"/><circle cx="150" cy="20" r="1.3"/><circle cx="220" cy="50" r="1"/><circle cx="270" cy="16" r="1.5"/><circle cx="370" cy="70" r="1.2"/><circle cx="60" cy="160" r="1.1"/><circle cx="340" cy="150" r="1.3"/><circle cx="120" cy="120" r="1"/></g>
+              <g transform="translate(330 60) rotate(-18)"><ellipse rx="52" ry="12" fill="none" stroke="#E8D3AE" stroke-width="6" opacity=".8"/><circle r="30" fill="#D9875A"/><path d="M-52 0 A52 12 0 0 0 52 0" fill="none" stroke="#E8D3AE" stroke-width="6"/></g>
+              <g fill="#7D746B"><path d="M90 70 l20 -8 l18 6 l6 18 l-10 16 l-22 4 l-14 -14 z"/><path d="M250 120 l12 -4 l10 6 l2 12 l-10 8 l-12 -2 l-6 -10 z"/></g>
+              <g fill="#4A4440"><circle cx="104" cy="80" r="5"/><circle cx="118" cy="94" r="3"/><circle cx="262" cy="128" r="2.5"/></g>
+              <g transform="translate(180 96)"><path d="M0 0 l8 -16 l6 12 l14 -6 l-6 14 l14 6 l-14 6 l6 14 l-14 -6 l-6 12 l-8 -16 l-14 6 l6 -14 l-12 -8 l14 -4 z" fill="#FFB36B"/><circle r="7" fill="#FFF4D6"/></g>
+              <path d="M300 236 L186 102" stroke="#FF5FD2" stroke-width="6" stroke-linecap="round" opacity=".9"/><path d="M300 236 L186 102" stroke="#FFE3F6" stroke-width="2" stroke-linecap="round"/>
+              <path d="M110 236 L180 100" stroke="#3AF0FF" stroke-width="6" stroke-linecap="round" opacity=".9"/><path d="M110 236 L180 100" stroke="#E0FDFF" stroke-width="2" stroke-linecap="round"/>
+              <path d="M0 240 Q 200 186 400 240 Z" fill="#E9EDF5"/><path d="M60 232 Q 200 194 340 232" stroke="#3AF0FF" stroke-width="3" fill="none"/>
+              <circle cx="200" cy="222" r="14" fill="#1A1E2E" stroke="#1E7F7A" stroke-width="2"/><circle cx="196" cy="216" r="2" fill="#FF3B3B"/><circle cx="206" cy="220" r="2" fill="#FFB36B"/>
+            </svg>
+            <img src="/shots/comet.jpg" alt="Comet Crusher in Pinch Park" onerror="this.remove()">
+          </div>
+          <div class="words"><h3>Comet Crusher <span class="new">New</span></h3><p>Fly your spaceship through space with a laser cannon in each hand and zap the space rocks before they hit you. Big rocks break into smaller ones, your radar shows what's coming, and it gets faster the longer you last. Played with controllers. Chase the top 10, shared by players on every device.</p></div>
         </article>
 
         <article class="hand-tile t-chess">
@@ -1251,19 +1294,19 @@
         <li><strong>No ads, no tracking.</strong> Delete your data from inside the game any time.</li>
         <li><strong>Comfort mode</strong> and break reminders for comfortable play.</li>
       </ul>
-      <div class="warning"><strong>Health &amp; safety:</strong> a very small number of people may have seizures from flashing lights or patterns. You can't see your room while playing, so you could hit a wall, furniture, a TV, a window, a person or a pet, and hurt yourself or someone else or break something. Play seated or standing in one place, and every time you play, first make sure there's at least one arm's length of open space in front of you, behind you, to both sides and above you (games like Table Tennis, Archery, Darts, Splash Cups and Fishing have you swing your arm, draw a bow, throw, toss or cast, Pinball opens with a short glide down to your machine, and in Laser Tag you aim by pointing both hands). In the racing games and Laser Tag the world moves around you while you stay still, which can make some people feel sick: play seated if you can, and keep Laser Tag's comfort options on until you're used to it. Take regular breaks, and stop if you feel unwell. Children should play only with adult supervision. You play at your own risk. Read the full <a href="/terms.html">health and safety information</a> before playing.</div>
+      <div class="warning"><strong>Health &amp; safety:</strong> a very small number of people may have seizures from flashing lights or patterns. You can't see your room while playing, so you could hit a wall, furniture, a TV, a window, a person or a pet, and hurt yourself or someone else or break something. Play seated or standing in one place, and every time you play, first make sure there's at least one arm's length of open space in front of you, behind you, to both sides and above you (games like Table Tennis, Archery, Darts, Splash Cups and Fishing have you swing your arm, draw a bow, throw, toss or cast, Pinball opens with a short glide down to your machine, in Laser Tag and Comet Crusher you aim by pointing both hands, and in Pinch Rush you pinch and move your hand quickly). In the racing games, Laser Tag, Pinch Rush and Comet Crusher the world moves around you while you stay still, which can make some people feel sick: play seated if you can, never really jump, duck or turn your body, and keep Laser Tag's comfort options on until you're used to it. Take regular breaks, and stop if you feel unwell. Children should play only with adult supervision. You play at your own risk. Read the full <a href="/terms.html">health and safety information</a> before playing.</div>
     </div>
   </section>
 
   <section id="faq">
     <div class="wrap faq">
       <div class="lead"><h2>Questions</h2></div>
-      <details><summary>How much does it cost?</summary><p>Pinch Park is $9.99 (US), a one-time purchase, on Apple Vision Pro, Meta Quest and Steam, with prices in other countries set by each store in local currency. Inside the game you earn coins by playing, working shifts and winning games. On Apple Vision Pro, coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 34 games.</p></details>
-      <details><summary>What do I need to play?</summary><p>An Apple Vision Pro, a Meta Quest, or a Windows PC with a SteamVR headset. You play with your hands (on Apple Vision Pro, look and pinch), and controllers work too. Laser Tag is made for controllers: Touch controllers on Meta Quest, VR controllers or a gamepad on Steam, and PlayStation VR2 Sense controllers (visionOS 26 or later) or a game controller on Apple Vision Pro.</p></details>
+      <details><summary>How much does it cost?</summary><p>Pinch Park is $9.99 (US), a one-time purchase, on Apple Vision Pro, Meta Quest and Steam, with prices in other countries set by each store in local currency. Inside the game you earn coins by playing, working shifts and winning games. On Apple Vision Pro, coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 36 games.</p></details>
+      <details><summary>What do I need to play?</summary><p>An Apple Vision Pro, a Meta Quest, or a Windows PC with a SteamVR headset. You play with your hands (on Apple Vision Pro, look and pinch), and controllers work too. Laser Tag and Comet Crusher are made for controllers: Touch controllers on Meta Quest, VR controllers or a gamepad on Steam, and PlayStation VR2 Sense controllers (visionOS 26 or later) or a game controller on Apple Vision Pro.</p></details>
       <details><summary>Can I play with friends on other devices?</summary><p>Yes. Players on Apple Vision Pro, Meta Quest and Steam all meet in the same Park, add each other as friends, visit each other's houses and play the same games. You sign in with the account your device already uses, with no password. On Meta Quest and Steam, Pinch Park is for ages 13 and up.</p></details>
       <details><summary>Do my coins and items follow me to another device?</summary><p>Yes. Your coins, items, friends, character and house are saved with your Pinch Park account. If you play on more than one kind of device, open <strong>Settings &amp; Safety</strong> → <strong>Link Your Devices</strong> to join them into one account: get a code on one device and type it on the other.</p></details>
       <details><summary>Do I have to walk around my room?</summary><p>No. Play seated or standing in one place: the game moves you. Just keep the space around you clear.</p></details>
-      <details><summary>Can I play with my friends?</summary><p>Yes. Meet up at the Park, add friends, and invite them to your house. All 34 games can be played with friends, and you can practice against the computer any time. For Laser Tag, start a party from Games › Laser Tag: you get a 6-character party code, and friends join with the code or by tapping Join next to your name, from any device. Everyone in the party can talk to each other, and when everyone's in, the host presses Start. Up to 6 people play, in any of the five modes and three arenas, and the computer fills any empty places. Every tag is checked by the match's host before it counts, so a modified game can't cheat.</p></details>
+      <details><summary>Can I play with my friends?</summary><p>Yes. Meet up at the Park, add friends, and invite them to your house. Every table, sports and racing game can be played with friends, and you can practice against the computer any time. Pinch Rush and Comet Crusher are just for you: chase a spot on their top 10 boards, shared by players on every device. For Laser Tag, start a party from Games › Laser Tag: you get a 6-character party code, and friends join with the code or by tapping Join next to your name, from any device. Everyone in the party can talk to each other, and when everyone's in, the host presses Start. Up to 6 people play, in any of the five modes and four arenas, and the computer fills any empty places. Every tag is checked by the match's host before it counts, so a modified game can't cheat.</p></details>
       <details><summary>Is it OK for kids?</summary><p>A parent or guardian agrees to the rules for anyone under 18. On Meta Quest and Steam, Pinch Park is for ages 13 and up. On Apple Vision Pro, players under 13 automatically get kid-safe mode (no voice chat, quick phrases only, no trading), and since Apple recommends Apple Vision Pro for ages 13 and up, younger children should play only with a parent's permission and supervision.</p></details>
       <details><summary>I need help with something.</summary><p>Visit <a href="/support.html">Support</a> or email <a href="mailto:support@pinchpark.com">support@pinchpark.com</a>.</p></details>
     </div>
