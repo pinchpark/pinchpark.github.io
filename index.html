@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pinch Park™: Hang Out & Play Together on Apple Vision Pro, Meta Quest and Steam</title>
-<meta name="description" content="Pinch Park™ is a social game coming to Apple Vision Pro, Meta Quest and Steam, where players on all three meet in the same Park. High-five for real with hand tracking, play 36 games including laser tag, pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
+<meta name="description" content="Pinch Park™ is a social game coming to Apple Vision Pro, Meta Quest and Steam, where players on all three meet in the same Park. High-five for real with hand tracking, play 37 games including laser tag, pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="Pinch Park™: Hang out &amp; play together">
-<meta property="og:description" content="Meet people at the Park, high-five for real, and play 36 games together. Coming soon to Apple Vision Pro, Meta Quest and Steam.">
+<meta property="og:description" content="Meet people at the Park, high-five for real, and play 37 games together. Coming soon to Apple Vision Pro, Meta Quest and Steam.">
 <meta property="og:image" content="https://pinchpark.com/og.png">
 <meta property="og:url" content="https://pinchpark.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -141,6 +141,7 @@
   .hand-tile p { margin: 6px 0 0; opacity: .92; font-size: 17px; }
   .t-archery { background: #2E6B3E; }
   .t-lasertag { background: #2B1B6B; }
+  .t-maze { background: #F4E38C; }
   .t-rush { background: #2F8FD8; }
   .t-comet { background: #141A44; }
   .t-chess { background: #4B2E83; }
@@ -296,7 +297,7 @@
     </nav>
     <div class="sky-copy">
       <h1>Pinch where you want to go.</h1>
-      <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 36 games, from chess with friends to 3-on-3 Laser Tag and high-score runs in Pinch Rush and Comet Crusher.</p>
+      <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 37 games, from chess with friends to 3-on-3 Laser Tag and high-score runs in Pinch Rush and Comet Crusher.</p>
       <div class="cta-row">
         <div class="platforms" role="group" aria-label="Coming soon to Apple Vision Pro, Meta Quest and Steam, $9.99">
           <small>Coming soon · play together on</small>
@@ -501,7 +502,7 @@
     <div class="board" id="chess-board" role="group" aria-label="Chessboard. White is at the bottom."></div>
     <div class="files" aria-hidden="true"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
     <div class="chess-bottom">
-      <p>In Pinch Park you play at real tables with friends, or the computer. Chess is 1 of 36 games. <a href="#games" id="chess-more">See them all</a></p>
+      <p>In Pinch Park you play at real tables with friends, or the computer. Chess is 1 of 37 games. <a href="#games" id="chess-more">See them all</a></p>
       <button class="btn" id="chess-new" type="button">New game</button>
     </div>
   </div>
@@ -511,12 +512,29 @@
   <section id="games">
     <div class="wrap">
       <div class="lead">
-        <h2>36 games, played together.</h2>
-        <p>Pull up a seat at a game table with a friend, or practice against the computer. Team up for 3-on-3 Laser Tag, race down mountains and round a track, fish off the dock at the lake, or walk past any table at the Park to watch a game live. And when you want to play on your own, chase the top 10 in Pinch Rush and Comet Crusher.</p>
+        <h2>37 games, played together.</h2>
+        <p>Pull up a seat at a game table with a friend, or practice against the computer. Catch the shape-shifting clown in Mischief Maze, team up for 3-on-3 Laser Tag, race down mountains and round a track, fish off the dock at the lake, or walk past any table at the Park to watch a game live. And when you want to play on your own, chase the top 10 in Pinch Rush and Comet Crusher.</p>
       </div>
 
       <!-- Real screenshots: drop images into /shots with these names and they replace the drawings automatically. -->
       <div class="hands">
+        <article class="hand-tile t-maze">
+          <div class="pic">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="240" fill="#FFF6E6"/>
+              <path d="M0 240 L400 240 L262 150 L138 150 Z" fill="#E9C478"/>
+              <path d="M0 0 L138 70 L138 150 L0 240 Z" fill="#FFBED6"/>
+              <path d="M400 0 L262 70 L262 150 L400 240 Z" fill="#FAE896"/>
+              <rect x="138" y="70" width="124" height="80" fill="#93D69E"/>
+              <circle cx="262" cy="98" r="14" fill="#FFE0C4"/><circle cx="262" cy="100" r="4" fill="#FF2D3D"/>
+              <path d="M252 86 L272 86 L264 62 Z" fill="#8E5CF7"/>
+              <path d="M204 222 h14 v-22 h10 l-17 -18 l-17 18 h10 z" fill="#FFD54F"/>
+            </svg>
+            <img src="/shots/maze.jpg" alt="Mischief Maze in Pinch Park" onerror="this.remove()">
+          </div>
+          <div class="words"><h3>Mischief Maze <span class="new">New</span></h3><p>A friendly mystery for up to 6 in a giant, winding maze of candy corridors, sunny halls, a starlight library and a glowing garden. Light your 5 lanterns, but watch out: one player is the secret Mischief Maker, a sneaky shape-shifting clown who can look just like someone else and boops keepers to sleep. Find a sleeping friend or ring the big bell, huddle, talk it over and vote. Played with controllers, with smooth turning.</p></div>
+        </article>
+
         <article class="hand-tile t-lasertag">
           <div class="pic">
             <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -1301,7 +1319,7 @@
   <section id="faq">
     <div class="wrap faq">
       <div class="lead"><h2>Questions</h2></div>
-      <details><summary>How much does it cost?</summary><p>Pinch Park is $9.99 (US), a one-time purchase, on Apple Vision Pro, Meta Quest and Steam, with prices in other countries set by each store in local currency. Inside the game you earn coins by playing, working shifts and winning games. On Apple Vision Pro, coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 36 games.</p></details>
+      <details><summary>How much does it cost?</summary><p>Pinch Park is $9.99 (US), a one-time purchase, on Apple Vision Pro, Meta Quest and Steam, with prices in other countries set by each store in local currency. Inside the game you earn coins by playing, working shifts and winning games. On Apple Vision Pro, coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 37 games.</p></details>
       <details><summary>What do I need to play?</summary><p>An Apple Vision Pro, a Meta Quest, or a Windows PC with a SteamVR headset. You play with your hands (on Apple Vision Pro, look and pinch), and controllers work too. Laser Tag and Comet Crusher are made for controllers: Touch controllers on Meta Quest, VR controllers or a gamepad on Steam, and PlayStation VR2 Sense controllers (visionOS 26 or later) or a game controller on Apple Vision Pro.</p></details>
       <details><summary>Can I play with friends on other devices?</summary><p>Yes. Players on Apple Vision Pro, Meta Quest and Steam all meet in the same Park, add each other as friends, visit each other's houses and play the same games. You sign in with the account your device already uses, with no password. On Meta Quest and Steam, Pinch Park is for ages 13 and up.</p></details>
       <details><summary>Do my coins and items follow me to another device?</summary><p>Yes. Your coins, items, friends, character and house are saved with your Pinch Park account. If you play on more than one kind of device, open <strong>Settings &amp; Safety</strong> → <strong>Link Your Devices</strong> to join them into one account: get a code on one device and type it on the other.</p></details>
