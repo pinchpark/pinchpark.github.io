@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pinch Park™: Hang Out & Play Together on Apple Vision Pro, Meta Quest and Steam</title>
-<meta name="description" content="Pinch Park™ is a social game coming to Apple Vision Pro, Meta Quest and Steam, where players on all three meet in the same Park. High-five for real with hand tracking, play 38 games including paintball, laser tag, pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
+<meta name="description" content="Pinch Park™ is a social game coming to Apple Vision Pro, Meta Quest and Steam, where players on all three meet in the same Park. High-five for real with hand tracking, play 42 games including dodgeball, tennis, badminton, paintball, laser tag, pinball, racing, fishing, bowling, basketball, archery and mini golf, and dress up your character.">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="Pinch Park™: Hang out &amp; play together">
-<meta property="og:description" content="Meet people at the Park, high-five for real, and play 38 games together. Coming soon to Apple Vision Pro, Meta Quest and Steam.">
+<meta property="og:description" content="Meet people at the Park, high-five for real, and play 42 games together. Coming soon to Apple Vision Pro, Meta Quest and Steam.">
 <meta property="og:image" content="https://pinchpark.com/og.png">
 <meta property="og:url" content="https://pinchpark.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -142,6 +142,10 @@
   .t-archery { background: #2E6B3E; }
   .t-lasertag { background: #2B1B6B; }
   .t-paintball { background: #2F6B2A; }
+  .t-dodgeball { background: #B5532A; }
+  .t-lawntennis { background: #2D5C9A; }
+  .t-badminton { background: #2F7D52; }
+  .t-hokm { background: #7A1E2B; }
   .t-maze { background: #5B2FA8; }
   .t-rush { background: #2F8FD8; }
   .t-comet { background: #141A44; }
@@ -298,7 +302,7 @@
     </nav>
     <div class="sky-copy">
       <h1>Pinch where you want to go.</h1>
-      <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 38 games, from chess with friends to 3-on-3 Paintball, Laser Tag and high-score runs in Pinch Rush and Comet Crusher.</p>
+      <p>Pinch Park is a social world coming to Apple Vision Pro, Meta Quest and Steam, so friends on every device can play together. Hang out at the Park, high-five for real, and play 42 games, from chess and Hokm with friends to tennis, badminton, 3-on-3 Dodgeball, Paintball, Laser Tag and high-score runs in Pinch Rush and Comet Crusher.</p>
       <div class="cta-row">
         <div class="platforms" role="group" aria-label="Coming soon to Apple Vision Pro, Meta Quest and Steam, $9.99">
           <small>Coming soon · play together on</small>
@@ -503,7 +507,7 @@
     <div class="board" id="chess-board" role="group" aria-label="Chessboard. White is at the bottom."></div>
     <div class="files" aria-hidden="true"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
     <div class="chess-bottom">
-      <p>In Pinch Park you play at real tables with friends, or the computer. Chess is 1 of 38 games. <a href="#games" id="chess-more">See them all</a></p>
+      <p>In Pinch Park you play at real tables with friends, or the computer. Chess is 1 of 42 games. <a href="#games" id="chess-more">See them all</a></p>
       <button class="btn" id="chess-new" type="button">New game</button>
     </div>
   </div>
@@ -513,12 +517,62 @@
   <section id="games">
     <div class="wrap">
       <div class="lead">
-        <h2>38 games, played together.</h2>
+        <h2>42 games, played together.</h2>
         <p>Pull up a seat at a game table with a friend, or practice against the computer. Run from the honking Clown in Mischief Maze, team up for 3-on-3 Laser Tag, race down mountains and round a track, fish off the dock at the lake, or walk past any table at the Park to watch a game live. And when you want to play on your own, chase the top 10 in Pinch Rush and Comet Crusher.</p>
       </div>
 
       <!-- Real screenshots: drop images into /shots with these names and they replace the drawings automatically. -->
       <div class="hands">
+        <article class="hand-tile t-dodgeball">
+          <div class="pic">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="240" fill="#C98A45"/>
+              <rect y="0" width="400" height="90" fill="#1F4E8C"/>
+              <rect x="0" y="150" width="400" height="10" fill="#E23B3B"/>
+              <circle cx="140" cy="120" r="30" fill="#D8322E"/><circle cx="270" cy="70" r="20" fill="#D8322E"/>
+            </svg>
+            <img src="/shots/dodgeball.jpg" alt="Dodgeball in Pinch Park" onerror="this.remove()">
+          </div>
+          <div class="words"><h3>Dodgeball <span class="new">New</span></h3><p>3 against 3 in a school gym, with a rubber ball in each hand. Throw it in a real arc, dodge what's coming at you, and stay on your own half. Get hit and you're out, but catch a ball and the thrower's out instead, and one of your team comes back in. First team to win 3 rounds wins. For 2 to 6 players, with the computer filling the teams.</p></div>
+        </article>
+
+        <article class="hand-tile t-lawntennis">
+          <div class="pic">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="240" fill="#2D5C9A"/>
+              <path d="M90 230 L150 40 L250 40 L310 230 Z" fill="none" stroke="#FFF" stroke-width="4"/>
+              <rect x="70" y="120" width="260" height="14" fill="#1A1A1A" opacity=".7"/>
+              <circle cx="300" cy="90" r="12" fill="#D9F03A"/>
+            </svg>
+            <img src="/shots/tennis.jpg" alt="Tennis in Pinch Park" onerror="this.remove()">
+          </div>
+          <div class="words"><h3>Tennis <span class="new">New</span></h3><p>A real-size tennis court with a racket in your hand. Swing through the ball and the game runs you to it: swing harder to hit faster, swing up for a lob, across to aim. Serve, rally and play to deuce and advantage, first to 4 games. Singles or doubles, 2 to 4 players, with the computer filling any empty spot.</p></div>
+        </article>
+
+        <article class="hand-tile t-badminton">
+          <div class="pic">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="240" fill="#2F7D52"/>
+              <rect x="60" y="110" width="280" height="40" fill="#FFF" opacity=".35"/>
+              <circle cx="210" cy="70" r="9" fill="#FFF"/><path d="M210 70 L235 50 L240 62 Z" fill="#FFF"/>
+            </svg>
+            <img src="/shots/badminton.jpg" alt="Badminton in Pinch Park" onerror="this.remove()">
+          </div>
+          <div class="words"><h3>Badminton <span class="new">New</span></h3><p>Smash the shuttle over the net in a sports hall. Swing up for a high clear, hit down hard from up high to smash, or tap it softly for a drop shot, and the game runs you to the shuttle. Rally scoring to 11. Singles or doubles, 2 to 4 players, with the computer filling any empty spot.</p></div>
+        </article>
+
+        <article class="hand-tile t-hokm">
+          <div class="pic">
+            <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="240" fill="#7A1E2B"/>
+              <rect x="150" y="60" width="60" height="86" rx="6" fill="#FFF"/><rect x="200" y="80" width="60" height="86" rx="6" fill="#FFF"/>
+              <text x="170" y="100" font-size="30" fill="#111">♠</text><text x="220" y="130" font-size="30" fill="#C0392B">♥</text>
+            </svg>
+            <img src="/shots/hokm.jpg" alt="Hokm in Pinch Park" onerror="this.remove()">
+          </div>
+          <div class="words"><h3>Hokm <span class="new">New</span></h3><p>The Persian card game, for 4 people in 2 teams. The Hakem picks the Hokm, the trump suit; follow the suit that was led if you can, and the highest Hokm card wins the trick. Win 7 tricks to win the hand, and 7 hands to win the game. A step-by-step guide teaches new players as they go.</p></div>
+        </article>
+
         <article class="hand-tile t-paintball">
           <div class="pic">
             <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -1338,7 +1392,7 @@
   <section id="faq">
     <div class="wrap faq">
       <div class="lead"><h2>Questions</h2></div>
-      <details><summary>How much does it cost?</summary><p>Pinch Park is $9.99 (US), a one-time purchase, on Apple Vision Pro, Meta Quest and Steam, with prices in other countries set by each store in local currency. Inside the game you earn coins by playing, working shifts and winning games. On Apple Vision Pro, coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 38 games.</p></details>
+      <details><summary>How much does it cost?</summary><p>Pinch Park is $9.99 (US), a one-time purchase, on Apple Vision Pro, Meta Quest and Steam, with prices in other countries set by each store in local currency. Inside the game you earn coins by playing, working shifts and winning games. On Apple Vision Pro, coin packs ($4.99, $9.99 and $14.99, with more coins per dollar in the bigger packs) are optional in-app purchases. There are no subscriptions, and you never need to buy anything to play any of the 42 games.</p></details>
       <details><summary>What do I need to play?</summary><p>An Apple Vision Pro, a Meta Quest, or a Windows PC with a SteamVR headset. You play with your hands (on Apple Vision Pro, look and pinch), and controllers work too. Laser Tag and Comet Crusher are made for controllers: Touch controllers on Meta Quest, VR controllers or a gamepad on Steam, and PlayStation VR2 Sense controllers (visionOS 26 or later) or a game controller on Apple Vision Pro.</p></details>
       <details><summary>Can I play with friends on other devices?</summary><p>Yes. Players on Apple Vision Pro, Meta Quest and Steam all meet in the same Park, add each other as friends, visit each other's houses and play the same games. You sign in with the account your device already uses, with no password. On Meta Quest and Steam, Pinch Park is for ages 13 and up.</p></details>
       <details><summary>Do my coins and items follow me to another device?</summary><p>Yes. Your coins, items, friends, character and house are saved with your Pinch Park account. If you play on more than one kind of device, open <strong>Settings &amp; Safety</strong> → <strong>Link Your Devices</strong> to join them into one account: get a code on one device and type it on the other.</p></details>
